@@ -1,0 +1,37 @@
+{
+"model_connections": {
+    "main": {
+      "name":"main",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "api_key": "",
+      "model_name": "qwen3.5-plus",
+      "router": "openai-chat-interleaved",
+      "stream": true,
+      "extra_args": {}
+    },
+    "mini": {
+      "name":"mini",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "api_key": "",
+      "model_name": "qwen3.5-plus",
+      "router": "openai-chat-interleaved",
+      "stream": true,
+      "extra_args": {}
+    }},
+  "default_agent": "architect",
+  "agent_model_mapping": {
+    "architect": "main",
+    "visual_designer": "main",
+    "frontend_architect": "main",
+    "backend_architect": "main",
+    "coder": "main",
+    "tester": "mini",
+    "explore": "mini"
+  },
+  "mcpServers": {
+    "mcp_pic": {
+      "command": "python",
+      "args": ["../MCP_PIC/mcp_pic_server.py"]
+    }
+  }
+}
